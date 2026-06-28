@@ -1,0 +1,51 @@
+transaction_id,date,customer_id,product_category,quantity,unit_price,total_amount,region,customer_age,customer_gender,payment_method,discount_percentage,shipping_days,product_rating
+1001,2024-01-05,C001,Electronics,2,450.00,900.00,North,35,Male,Credit Card,5,3,4.5
+1002,2024-01-06,C002,Clothing,5,50.00,250.00,South,28,Female,Debit Card,10,5,4.0
+1003,2024-01-07,C003,Home & Garden,1,1200.00,1200.00,East,45,Male,Online Banking,0,2,5.0
+1004,2024-01-08,C004,Electronics,3,200.00,600.00,West,32,Female,Credit Card,15,4,3.5
+1005,2024-01-09,C005,Clothing,2,75.00,150.00,North,26,Male,Debit Card,5,6,4.2
+1006,2024-01-10,C001,Electronics,1,800.00,800.00,North,35,Male,Credit Card,0,2,4.8
+1007,2024-01-11,C006,Sports,4,120.00,480.00,South,31,Female,Credit Card,10,3,4.6
+1008,2024-01-12,C007,Home & Garden,2,300.00,600.00,East,52,Male,Online Banking,5,7,3.8
+1009,2024-01-13,C008,Clothing,6,45.00,270.00,West,24,Female,Debit Card,20,8,3.2
+1010,2024-01-14,C002,Electronics,1,950.00,950.00,South,28,Female,Credit Card,8,2,4.7
+1011,2024-01-15,C009,Sports,3,150.00,450.00,North,38,Male,Online Banking,5,4,4.4
+1012,2024-01-16,C010,Clothing,4,60.00,240.00,East,29,Female,Debit Card,12,5,3.9
+1013,2024-01-17,C011,Electronics,2,550.00,1100.00,West,41,Male,Credit Card,0,3,4.9
+1014,2024-01-18,C003,Home & Garden,1,1000.00,1000.00,East,45,Male,Online Banking,10,6,4.3
+1015,2024-01-19,C012,Sports,5,100.00,500.00,South,33,Female,Credit Card,5,4,4.5
+1016,2024-01-20,C013,Clothing,3,70.00,210.00,North,27,Male,Debit Card,15,7,3.6
+1017,2024-01-21,C014,Electronics,1,1200.00,1200.00,West,48,Female,Credit Card,0,2,5.0
+1018,2024-01-22,C015,Home & Garden,2,250.00,500.00,North,36,Male,Online Banking,8,5,4.2
+1019,2024-01-23,C016,Sports,2,180.00,360.00,East,30,Female,Credit Card,10,3,4.7
+1020,2024-01-24,C017,Clothing,1,95.00,95.00,South,25,Male,Debit Card,20,9,2.8
+1021,2024-01-25,C004,Electronics,3,400.00,1200.00,West,32,Female,Credit Card,5,3,4.4
+1022,2024-01-26,C018,Sports,4,140.00,560.00,North,35,Male,Online Banking,0,2,4.8
+1023,2024-01-27,C019,Clothing,2,80.00,160.00,East,26,Female,Debit Card,10,6,3.7
+1024,2024-01-28,C020,Home & Garden,3,350.00,1050.00,South,44,Male,Credit Card,5,4,4.6
+1025,2024-01-29,C021,Electronics,1,700.00,700.00,North,39,Female,Credit Card,8,2,4.5
+1026,2024-01-30,C005,Clothing,5,55.00,275.00,West,26,Male,Debit Card,15,7,3.8
+1027,2024-02-01,C022,Sports,3,160.00,480.00,East,31,Female,Credit Card,5,3,4.3
+1028,2024-02-02,C023,Home & Garden,1,800.00,800.00,North,50,Male,Online Banking,0,5,4.9
+1029,2024-02-03,C024,Electronics,2,600.00,1200.00,South,37,Female,Credit Card,10,2,4.6
+1030,2024-02-04,C025,Clothing,4,65.00,260.00,West,28,Male,Debit Card,12,6,3.9
+1031,2024-02-05,C001,Electronics,1,950.00,950.00,North,35,Male,Credit Card,0,3,4.7
+1032,2024-02-06,C026,Sports,3,130.00,390.00,East,33,Female,Online Banking,8,4,4.4
+1033,2024-02-07,C027,Home & Garden,2,400.00,800.00,South,46,Male,Credit Card,5,7,4.0
+1034,2024-02-08,C028,Clothing,3,75.00,225.00,North,25,Female,Debit Card,20,8,3.1
+1035,2024-02-09,C029,Electronics,2,500.00,1000.00,West,42,Male,Credit Card,5,2,4.8
+1036,2024-02-10,C030,Sports,4,110.00,440.00,East,29,Female,Credit Card,10,3,4.2
+1037,2024-02-11,C031,Clothing,2,85.00,170.00,South,27,Male,Debit Card,15,5,3.5
+1038,2024-02-12,C003,Home & Garden,1,1100.00,1100.00,East,45,Male,Online Banking,0,6,5.0
+1039,2024-02-13,C032,Electronics,3,350.00,1050.00,North,40,Female,Credit Card,8,2,4.5
+1040,2024-02-14,C033,Sports,2,150.00,300.00,West,34,Male,Online Banking,5,4,4.6
+1041,2024-02-15,C034,Clothing,5,50.00,250.00,South,26,Female,Debit Card,10,7,3.8
+1042,2024-02-16,C002,Electronics,1,800.00,800.00,East,28,Female,Credit Card,12,3,4.3
+1043,2024-02-17,C035,Home & Garden,2,600.00,1200.00,North,48,Male,Credit Card,0,5,4.9
+1044,2024-02-18,C036,Sports,3,120.00,360.00,West,31,Female,Debit Card,5,2,4.4
+1045,2024-02-19,C037,Clothing,4,60.00,240.00,East,24,Male,Credit Card,15,6,3.6
+1046,2024-02-20,C038,Electronics,2,450.00,900.00,South,37,Female,Credit Card,8,3,4.7
+1047,2024-02-21,C039,Home & Garden,1,950.00,950.00,West,43,Male,Online Banking,5,7,4.2
+1048,2024-02-22,C040,Sports,4,100.00,400.00,North,30,Female,Credit Card,10,4,4.1
+1049,2024-02-23,C041,Clothing,3,70.00,210.00,East,28,Male,Debit Card,12,5,3.7
+1050,2024-02-24,C042,Electronics,1,1100.00,1100.00,South,44,Female,Credit Card,0,2,4.9
